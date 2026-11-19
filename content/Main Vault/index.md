@@ -1,5 +1,6 @@
 ---
 title: Welcome
+publish: true
 ---
 Notes connecting three careers: systems engineering,
 teaching, and psychotherapy.
