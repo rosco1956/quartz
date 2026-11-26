@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "fleeting"'
+    - type == "fleeting"
 views:
   - type: table
     name: To process
@@ -11,3 +11,6 @@ views:
     sort:
       - property: created
         direction: ASC
+    columnSize:
+      file.name: 466
+      note.areas: 413
