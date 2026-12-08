@@ -1,12 +1,16 @@
 ---
 type: source
-areas: []
-author: 
-year: 
-chapter: 
+kind:
+areas:
+author:
+year:
+chapter:
+aliases:
 status: reading
-created: {{date:YYYY-MM-DD}}
+created:
+  "{ date:YYYY-MM-DD }":
 publish: false
+"":
 ---
 # {{title}}
 

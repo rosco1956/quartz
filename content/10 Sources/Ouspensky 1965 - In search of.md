@@ -1,5 +1,6 @@
 ---
-type: book
+type: source
+kind: book
 areas:
   - gurdjieff
   - education

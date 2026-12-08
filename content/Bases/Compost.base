@@ -8,3 +8,5 @@ views:
       - file.name
       - areas
       - created
+    columnSize:
+      file.name: 361

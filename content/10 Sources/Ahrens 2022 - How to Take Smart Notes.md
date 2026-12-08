@@ -1,8 +1,9 @@
 ---
-type: Book
+type: source
+kind: book
 areas:
   - education
-author: Dr. Sonke Ahrens
+author: Sonke Ahrens
 year: "2022"
 chapter: The six steps to successful writing
 status: reading
@@ -16,6 +17,7 @@ The book really in step with how I try and take notes so it is really affirming.
 ## Passages worth keeping
 - p. 56 Multitasking doesn't work.
 - P. 92 the brain is a machine for jumping to conclusions 
+- p.122 change in behaviour
 
 ## Ideas it sparked
 Each one can become a permanent note:

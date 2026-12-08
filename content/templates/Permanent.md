@@ -1,9 +1,11 @@
 ---
 type: permanent
+kind:
 areas: []
 status: seedling
-source: 
-created: {{date:YYYY-MM-DD}}
+source:
+created:
+  "{ date:YYYY-MM-DD }":
 publish: false
 ---
 # {{title}}

@@ -3,7 +3,7 @@ type: fleeting
 areas:
   - engineering 
   - spirituality
-  - expressive arts 
+  - expressive-arts 
 created: 2026-11-20
 publish: false
 Book: How to take smart notes

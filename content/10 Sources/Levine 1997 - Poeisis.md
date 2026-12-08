@@ -1,8 +1,8 @@
 ---
-type: book
+type: source
 areas:
   - psychotherapy 
-  - expressive arts 
+  - expressive-arts 
 author: Stephen K. Levine
 year: "1997"
 chapter:
